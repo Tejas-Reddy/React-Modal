@@ -1,0 +1,32 @@
+body {
+  height: 100vh;
+  font-family: sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f4fc;
+  color: #2e384d;
+}
+
+.main-con {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  border: none;
+  padding: 4px 8px;
+  border-radius: 12px;
+  background-color: #0538FF;
+  cursor: pointer;
+  color: #fff;
+  height: 40px;
+  width: 100px;
+}
+
+.btn:hover {
+  background-color: #2955FF;
+}
